@@ -53,6 +53,4 @@ This project was created as part of an academic assignment to understand front-e
 
 ## Credits
 Original project reference:
-https://github.com/tech2etc/Build-Ecommerce-Website-With-HTML-CSS-JavaScript
-
-The original developer is credited for the reference implementation. This repository is used for academic learning and practice.
+https://github.com/tech2etc/Build-Ecommerce-Website-With-HTML-CS
