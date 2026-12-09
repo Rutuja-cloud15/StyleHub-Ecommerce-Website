@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - StyleHub</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <section id="header">
+        <a href="index.html" class="logo">StyleHub</a>
+
+        <div>
+            <ul id="navbar">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a class="active" href="contact.html">Contact</a></li>
+                <li><a href="cart.html"><i class="fa-solid fa-bag-shopping"></i></a></li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="contact-banner">
+        <h2>Contact Us</h2>
+        <p>We would love to hear from you!</p>
+    </section>
+
+    <section id="contact-details">
+
+        <div class="contact-info">
+            <h2>Get In Touch</h2>
+            <p>Have a question about our products or your order? Send us a message.</p>
+
+            <div class="info-box">
+                <i class="fa-solid fa-location-dot"></i>
+                <p>Mumbai, Maharashtra, India</p>
+            </div>
+
+            <div class="info-box">
+                <i class="fa-solid fa-envelope"></i>
+                <p>support@stylehub.com</p>
+            </div>
+
+            <div class="info-box">
+                <i class="fa-solid fa-clock"></i>
+                <p>Monday - Saturday, 10 AM - 6 PM</p>
+            </div>
+        </div>
+
+        <div class="contact-form">
+            <h2>Send Us a Message</h2>
+
+            <form id="messageForm">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <input type="text" placeholder="Subject" required>
+                <textarea placeholder="Your Message" rows="6" required></textarea>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+
+    </section>
+
+    <section id="newsletter">
+        <div>
+            <h4>Sign Up For Newsletter</h4>
+            <p>Get updates about our latest collections and <span>special offers.</span></p>
+        </div>
+
+        <div class="form">
+            <input type="email" placeholder="Your email address">
+            <button>Sign Up</button>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-col">
+            <h3>StyleHub</h3>
+            <h4>Contact</h4>
+            <p><strong>Address:</strong> Mumbai, Maharashtra, India</p>
+            <p><strong>Email:</strong> support@stylehub.com</p>
+            <p><strong>Hours:</strong> 10 AM - 6 PM</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>About</h4>
+            <a href="about.html">About Us</a>
+            <a href="blog.html">Our Blog</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+
+        <div class="footer-col">
+            <h4>My Account</h4>
+            <a href="cart.html">View Cart</a>
+            <a href="shop.html">Shop Now</a>
+        </div>
+
+        <div class="copyright">
+            <p>© 2026 StyleHub. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById("messageForm").addEventListener("submit", function(event) {
+            event.preventDefault();
+            alert("Thank you for contacting StyleHub! This is a demo form.");
+            this.reset();
+        });
+    </script>
+
+</body>
+</html>
