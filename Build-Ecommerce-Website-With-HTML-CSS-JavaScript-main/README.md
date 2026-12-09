@@ -41,16 +41,3 @@ E-Commerce-Website/
 ├── style.css
 └── README.md
 ```
-
-## How to Run the Project
-1. Download or clone this repository.
-2. Open the project folder in Visual Studio Code.
-3. Open `index.html` using Live Server.
-4. Explore the website through your browser.
-
-## Purpose
-This project was created as part of an academic assignment to understand front-end web development and the basic concepts of an E-Commerce website.
-
-## Credits
-Original project reference:
-https://github.com/tech2etc/Build-Ecommerce-Website-With-HTML-CS
